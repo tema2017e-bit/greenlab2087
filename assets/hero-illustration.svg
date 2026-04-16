@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" style="stop-color:#EDFAF0"/>
+<stop offset="100%" style="stop-color:#D8F3DC"/>
+</linearGradient>
+<linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" style="stop-color:#52B788"/>
+<stop offset="100%" style="stop-color:#2D6A4F"/>
+</linearGradient>
+<linearGradient id="lightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" style="stop-color:#F4E285"/>
+<stop offset="100%" style="stop-color:#F9DC5C"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#skyGrad)" rx="20"/>
+<g opacity="0.1" stroke="#2D6A4F" stroke-width="0.5">
+<line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/>
+<line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/>
+<line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/>
+<line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/>
+<line x1="0" y1="450" x2="800" y2="450"/>
+<line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/>
+<line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/>
+<line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/>
+<line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/>
+<line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/>
+<line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/>
+<line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/>
+<line x1="750" y1="0" x2="750" y2="500"/>
+</g>
+<rect x="250" y="180" width="300" height="220" rx="16" fill="#40916C"/>
+<rect x="270" y="200" width="260" height="180" rx="8" fill="#1B4332"/>
+<rect x="290" y="210" width="220" height="12" rx="6" fill="url(#lightGrad)"/>
+<g opacity="0.4">
+<line x1="320" y1="225" x2="300" y2="280" stroke="#F9DC5C" stroke-width="2"/>
+<line x1="360" y1="225" x2="350" y2="280" stroke="#F9DC5C" stroke-width="2"/>
+<line x1="400" y1="225" x2="400" y2="280" stroke="#F9DC5C" stroke-width="2"/>
+<line x1="440" y1="225" x2="450" y2="280" stroke="#F9DC5C" stroke-width="2"/>
+<line x1="480" y1="225" x2="500" y2="280" stroke="#F9DC5C" stroke-width="2"/>
+</g>
+<line x1="340" y1="380" x2="340" y2="260" stroke="#40916C" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="325" cy="290" rx="22" ry="12" fill="url(#leafGrad)" transform="rotate(-20 325 290)"/>
+<ellipse cx="355" cy="275" rx="20" ry="11" fill="url(#leafGrad)" transform="rotate(15 355 275)"/>
+<ellipse cx="330" cy="265" rx="18" ry="10" fill="url(#leafGrad)" transform="rotate(-10 330 265)"/>
+<ellipse cx="350" cy="255" rx="15" ry="8" fill="url(#leafGrad)" transform="rotate(10 350 255)"/>
+<line x1="400" y1="380" x2="400" y2="280" stroke="#40916C" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="388" cy="310" rx="18" ry="10" fill="url(#leafGrad)" transform="rotate(-15 388 310)"/>
+<ellipse cx="412" cy="295" rx="16" ry="9" fill="url(#leafGrad)" transform="rotate(20 412 295)"/>
+<ellipse cx="392" cy="285" rx="14" ry="8" fill="url(#leafGrad)" transform="rotate(-5 392 285)"/>
+<line x1="460" y1="380" x2="460" y2="310" stroke="#40916C" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="450" cy="330" rx="15" ry="8" fill="url(#leafGrad)" transform="rotate(-20 450 330)"/>
+<ellipse cx="470" cy="320" rx="14" ry="7" fill="url(#leafGrad)" transform="rotate(15 470 320)"/>
+<ellipse cx="455" cy="315" rx="12" ry="6" fill="url(#leafGrad)" transform="rotate(-5 455 315)"/>
+<ellipse cx="400" cy="385" rx="120" ry="12" fill="#6B705C" opacity="0.6"/>
+<circle cx="280" cy="250" r="8" fill="#52B788" opacity="0.9"/>
+<circle cx="280" cy="250" r="4" fill="#D8F3DC"/>
+<circle cx="520" cy="250" r="8" fill="#52B788" opacity="0.9"/>
+<circle cx="520" cy="250" r="4" fill="#D8F3DC"/>
+<rect x="370" y="195" width="60" height="20" rx="4" fill="#1B4332"/>
+<text x="400" y="210" text-anchor="middle" fill="#52B788" font-size="11" font-family="monospace">22 C</text>
+<g opacity="0.3">
+<ellipse cx="150" cy="120" rx="25" ry="12" fill="#52B788" transform="rotate(-30 150 120)"/>
+<ellipse cx="650" cy="100" rx="20" ry="10" fill="#52B788" transform="rotate(20 650 100)"/>
+<ellipse cx="100" cy="350" rx="18" ry="9" fill="#52B788" transform="rotate(-15 100 350)"/>
+<ellipse cx="700" cy="380" rx="22" ry="11" fill="#52B788" transform="rotate(25 700 380)"/>
+</g>
+</svg>

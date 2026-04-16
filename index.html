@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Зелёная лаборатория — методические материалы по использованию гроубокса в школьном обучении">
+    <title>Зелёная лаборатория — Методические материалы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#hero" class="logo">
+                <img src="assets/logo.svg" alt="Зелёная лаборатория" class="logo__icon">
+                <span class="logo__text">Зелёная лаборатория</span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link" data-section="about">О ресурсе</a></li>
+                    <li><a href="#methodics" class="nav__link" data-section="methodics">Материалы</a></li>
+                    <li><a href="#lessons" class="nav__link" data-section="lessons">Уроки</a></li>
+                    <li><a href="#constructor" class="nav__link" data-section="constructor">Конструктор</a></li>
+                    <li><a href="#growbox-guide" class="nav__link" data-section="growbox-guide">Гроубокс</a></li>
+                    <li><a href="#game" class="nav__link" data-section="game">Игра</a></li>
+                    <li><a href="#faq" class="nav__link" data-section="faq">FAQ</a></li>
+                    <li><a href="#contacts" class="nav__link" data-section="contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Закрыть меню">&times;</button>
+        <nav class="mobile-menu__nav">
+            <ul class="mobile-menu__list">
+                <li><a href="#about" class="mobile-menu__link" data-section="about">О ресурсе</a></li>
+                <li><a href="#methodics" class="mobile-menu__link" data-section="methodics">Материалы</a></li>
+                <li><a href="#lessons" class="mobile-menu__link" data-section="lessons">Уроки</a></li>
+                <li><a href="#constructor" class="mobile-menu__link" data-section="constructor">Конструктор</a></li>
+                <li><a href="#growbox-guide" class="mobile-menu__link" data-section="growbox-guide">Гроубокс</a></li>
+                <li><a href="#game" class="mobile-menu__link" data-section="game">Игра</a></li>
+                <li><a href="#faq" class="mobile-menu__link" data-section="faq">FAQ</a></li>
+                <li><a href="#contacts" class="mobile-menu__link" data-section="contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <span class="hero__badge">Методические материалы для школы</span>
+                    <h1 class="hero__title">Зелёная лаборатория</h1>
+                    <p class="hero__subtitle">Готовые сценарии уроков, практические задания и интерактивные материалы по использованию гроубокса в школьном обучении биологии, экологии и технологии</p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary" id="openMaterialsBtn">Открыть материалы</button>
+                        <a href="#lessons" class="btn btn--outline" data-scroll="lessons">Смотреть уроки</a>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number" id="statLessons">12</span>
+                            <span class="hero__stat-label">готовых уроков</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number" id="statTopics">10</span>
+                            <span class="hero__stat-label">тем занятий</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number" id="statAges">3</span>
+                            <span class="hero__stat-label">возрастные группы</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <img src="assets/hero-illustration.svg" alt="Иллюстрация: гроубокс и растения" class="hero__image">
+                </div>
+            </div>
+            <div class="hero__pattern"></div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container about__inner">
+                <div class="about__header">
+                    <span class="section-label">О ресурсе</span>
+                    <h2 class="section-title">Цифровая библиотека методических материалов</h2>
+                    <p class="section-description">Ресурс создан для учителей, которые хотят использовать гроубокс — компактную установку для выращивания растений с контролируемой средой — на уроках биологии, экологии и технологии. Здесь вы найдёте готовые сценарии занятий, карточки наблюдений, эксперименты и проектные задания для разных возрастных групп.</p>
+                </div>
+                <div class="about__features">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4" y="8" width="32" height="24" rx="3" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                                <path d="M12 16h16M12 20h12M12 24h8" stroke="#2D6A4F" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="32" cy="12" r="4" fill="#52B788"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Готовые сценарии</h3>
+                        <p class="feature-card__text">Каждый урок содержит подробный план занятия, цели, оборудование и ожидаемые результаты</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4l4 8h8l-6 5 2 9-8-5-8 5 2-9-6-5h8z" stroke="#2D6A4F" stroke-width="2" fill="none" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Три возрастные группы</h3>
+                        <p class="feature-card__text">Материалы адаптированы для младшей, средней и старшей школы с учётом возрастных особенностей</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="14" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                                <path d="M14 20l4 4 8-8" stroke="#52B788" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Практическая направленность</h3>
+                        <p class="feature-card__text">Все задания связаны с реальными наблюдениями и экспериментами в гроубоксе</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="6" width="12" height="12" rx="2" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                                <rect x="22" y="6" width="12" height="12" rx="2" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                                <rect x="6" y="22" width="12" height="12" rx="2" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                                <rect x="22" y="22" width="12" height="12" rx="2" stroke="#52B788" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Конструктор уроков</h3>
+                        <p class="feature-card__text">Соберите индивидуальный сценарий занятия, выбрав возрастную группу, тему и формат</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodics Section -->
+        <section class="methodics" id="methodics">
+            <div class="container methodics__inner">
+                <div class="methodics__header">
+                    <span class="section-label">Методические материалы</span>
+                    <h2 class="section-title">Материалы по возрастным группам</h2>
+                    <p class="section-description">Выберите возрастную группу, чтобы увидеть соответствующие методические материалы и сценарии уроков</p>
+                </div>
+                <div class="tabs" id="ageTabs">
+                    <button class="tab tab--active" data-tab="junior" id="tabJunior">Младшая школа</button>
+                    <button class="tab" data-tab="middle" id="tabMiddle">Средняя школа</button>
+                    <button class="tab" data-tab="senior" id="tabSenior">Старшая школа</button>
+                </div>
+                <div class="methodics__content" id="methodicsContent">
+                    <!-- Junior -->
+                    <div class="methodics__panel methodics__panel--active" id="panelJunior">
+                        <div class="methodics__cards">
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-1.svg" alt="Иллюстрация: учитель и растения">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--observation">наблюдение</span>
+                                        <span class="badge badge--junior">младшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Как растёт растение</h3>
+                                    <p class="methodics-card__desc">Учащиеся наблюдают за прорастанием семян, фиксируют изменения и учатся ухаживать за растениями</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Посадка семян в гроубокс</li>
+                                        <li>Ежедневные наблюдения и записи</li>
+                                        <li>Измерение высоты ростков</li>
+                                        <li>Сравнение скорости роста</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="junior-growth">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-1.svg" alt="Иллюстрация: части растения">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--experiment">эксперимент</span>
+                                        <span class="badge badge--junior">младшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Части растения</h3>
+                                    <p class="methodics-card__desc">Изучение строения растения: корень, стебель, лист, цветок — на живом примере в гроубоксе</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Рассматривание частей растения</li>
+                                        <li>Зарисовка и подписывание</li>
+                                        <li>Функции каждой части</li>
+                                        <li>Создание модели растения</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="junior-parts">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-1.svg" alt="Иллюстрация: условия для растений">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--project">мини-проект</span>
+                                        <span class="badge badge--junior">младшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Что нужно растениям для жизни</h3>
+                                    <p class="methodics-card__desc">Опытным путём определяем условия, необходимые для роста: свет, вода, тепло, воздух</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Сравнение растений с разным уходом</li>
+                                        <li>Настройка света в гроубоксе</li>
+                                        <li>Контроль полива</li>
+                                        <li>Выводы о необходимых условиях</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="junior-needs">Получить материалы</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Middle -->
+                    <div class="methodics__panel" id="panelMiddle">
+                        <div class="methodics__cards">
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: фотосинтез">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--experiment">эксперимент</span>
+                                        <span class="badge badge--middle">средняя школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Фотосинтез и дыхание растений</h3>
+                                    <p class="methodics-card__desc">Исследование процессов фотосинтеза и дыхания через изменение уровня CO₂ и освещённости в гроубоксе</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Измерение уровня CO₂ при разном свете</li>
+                                        <li>Наблюдение за устьицами</li>
+                                        <li>Сравнение дневного и ночного режима</li>
+                                        <li>Построение графиков</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="middle-photosynthesis">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: круговорот веществ">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--observation">наблюдение</span>
+                                        <span class="badge badge--middle">средняя школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Круговорот веществ в экосистеме</h3>
+                                    <p class="methodics-card__desc">Моделирование замкнутой экосистемы в гроубоксе с растениями, почвой и микроорганизмами</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Создание мини-экосистемы</li>
+                                        <li>Наблюдение за циклами веществ</li>
+                                        <li>Роль каждого компонента</li>
+                                        <li>Анализ устойчивости системы</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="middle-cycle">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: почва и питание">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--experiment">эксперимент</span>
+                                        <span class="badge badge--middle">средняя школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Почва и питательные вещества</h3>
+                                    <p class="methodics-card__desc">Изучение состава почвы, роли макро- и микроэлементов в развитии растений</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Анализ разных типов субстратов</li>
+                                        <li>Добавление удобрений</li>
+                                        <li>Сравнение роста на разных средах</li>
+                                        <li>Определение дефицита элементов</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="middle-soil">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: влияние света">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--experiment">эксперимент</span>
+                                        <span class="badge badge--middle">средняя школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Влияние света на рост растения</h3>
+                                    <p class="methodics-card__desc">Исследование зависимости роста и развития растений от интенсивности и спектра освещения</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Настройка разных спектров LED</li>
+                                        <li>Измерение скорости роста</li>
+                                        <li>Оценка качества листьев</li>
+                                        <li>Сравнительный анализ результатов</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="middle-light">Получить материалы</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Senior -->
+                    <div class="methodics__panel" id="panelSenior">
+                        <div class="methodics__cards">
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: физиология растений">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--experiment">эксперимент</span>
+                                        <span class="badge badge--senior">старшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Физиология растений</h3>
+                                    <p class="methodics-card__desc">Углублённое изучение физиологических процессов: водный обмен, минеральное питание, гормональная регуляция</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Измерение транспирации</li>
+                                        <li>Анализ питательных растворов</li>
+                                        <li>Изучение влияния фитогормонов</li>
+                                        <li>Статистическая обработка данных</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="senior-physiology">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: биоинженерия">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--project">проект</span>
+                                        <span class="badge badge--senior">старшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Биоинженерия и агротехнологии</h3>
+                                    <p class="methodics-card__desc">Знакомство с современными методами селекции, генетики и автоматизации в растениеводстве</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Основы селекции и гибридизации</li>
+                                        <li>Автоматизация контроля среды</li>
+                                        <li>Проектирование системы мониторинга</li>
+                                        <li>Презентация проекта</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="senior-bioeng">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: климат и агроэкология">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--project">проект</span>
+                                        <span class="badge badge--senior">старшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Климат и агроэкология</h3>
+                                    <p class="methodics-card__desc">Исследование влияния климатических факторов на продуктивность растений и адаптацию к изменениям</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Моделирование климатических условий</li>
+                                        <li>Оценка стрессовых факторов</li>
+                                        <li>Адаптационные механизмы растений</li>
+                                        <li>Рекомендации для сельского хозяйства</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="senior-climate">Получить материалы</button>
+                                </div>
+                            </div>
+                            <div class="methodics-card">
+                                <div class="methodics-card__visual">
+                                    <img src="assets/methodics-2.svg" alt="Иллюстрация: управление средой">
+                                </div>
+                                <div class="methodics-card__body">
+                                    <div class="methodics-card__tags">
+                                        <span class="badge badge--experiment">эксперимент</span>
+                                        <span class="badge badge--senior">старшая школа</span>
+                                    </div>
+                                    <h3 class="methodics-card__title">Управление средой выращивания</h3>
+                                    <p class="methodics-card__desc">Практическое освоение систем контроля температуры, влажности, освещения и вентиляции в гроубоксе</p>
+                                    <ul class="methodics-card__list">
+                                        <li>Настройка параметров среды</li>
+                                        <li>Программирование режимов</li>
+                                        <li>Сбор и анализ данных датчиков</li>
+                                        <li>Оптимизация условий выращивания</li>
+                                    </ul>
+                                    <button class="btn btn--small btn--primary" data-modal="materials" data-topic="senior-environment">Получить материалы</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lessons Section -->
+        <section class="lessons" id="lessons">
+            <div class="container lessons__inner">
+                <div class="lessons__header">
+                    <span class="section-label">Примеры уроков</span>
+                    <h2 class="section-title">Карточки уроков для гроубокса</h2>
+                    <p class="section-description">Выберите направление, чтобы отфильтровать уроки по предметной области</p>
+                </div>
+                <div class="filters" id="lessonFilters">
+                    <button class="filter filter--active" data-filter="all">Все</button>
+                    <button class="filter" data-filter="biology">Биология</button>
+                    <button class="filter" data-filter="ecology">Экология</button>
+                    <button class="filter" data-filter="technology">Технология</button>
+                    <button class="filter" data-filter="project">Проектная деятельность</button>
+                </div>
+                <div class="lessons__grid" id="lessonsGrid">
+                    <!-- Lesson 1 -->
+                    <div class="lesson-card" data-category="biology" data-age="junior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--junior">Младшая школа</span>
+                            <span class="lesson-card__type badge badge--observation">наблюдение</span>
+                        </div>
+                        <h3 class="lesson-card__title">Как растёт растение</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> сформировать представление о жизненном цикле растения через наблюдение за прорастанием семян в гроубоксе</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Учащиеся высаживают семена быстрорастущих культур (редис, кресс-салат) в гроубокс. В течение 2 недель ежедневно фиксируют изменения: появление всходов, рост стебля, раскрытие листьев. Ведут дневник наблюдений с зарисовками и измерениями.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Организует посадку, показывает как правильно измерять росток, помогает вести дневник, задаёт направляющие вопросы</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Посадка семян, ежедневные измерения, зарисовки, заполнение таблицы наблюдений, обсуждение результатов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс обеспечивает стабильные условия: заданную температуру, автоматический полив, освещение определённого спектра и продолжительности</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся понимают этапы роста растения, умеют вести наблюдения и фиксировать данные, делают вывод о условиях, необходимых для роста</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 2 -->
+                    <div class="lesson-card" data-category="biology" data-age="junior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--junior">Младшая школа</span>
+                            <span class="lesson-card__type badge badge--experiment">эксперимент</span>
+                        </div>
+                        <h3 class="lesson-card__title">Части растения</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> изучить строение растения, функции органов на примере растений, выращенных в гроубоксе</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Учащиеся рассматривают растения из гроубокса, находят и зарисовывают корень, стебель, листья, цветки. Обсуждают функцию каждой части. Создают бумажную модель растения с подписями.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Демонстрирует части растения, объясняет функции, организует практическую работу, проверяет модели</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Рассматривание, зарисовка, создание модели, подписывание частей, обсуждение</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс предоставляет здоровые растения с хорошо развитыми частями для наглядного изучения</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся знают основные части растения и их функции, умеют создавать модели</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 3 -->
+                    <div class="lesson-card" data-category="ecology" data-age="junior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--junior">Младшая школа</span>
+                            <span class="lesson-card__type badge badge--project">мини-проект</span>
+                        </div>
+                        <h3 class="lesson-card__title">Что нужно растениям для жизни</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> опытным путём определить условия, необходимые для жизни растений</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Группы учащихся создают разные условия в гроубоксе: одна группа растений получает мало света, другая — мало воды. Сравнивают результаты через 2 недели, делают выводы.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Помогает спланировать эксперимент, контролирует условия в гроубоксе, направляет обсуждение</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Формулирование гипотез, настройка условий в гроубоксе, наблюдения, сравнение результатов, выводы</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс позволяет точно контролировать отдельные факторы: свет, воду, температуру — и менять их по заданию</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся понимают потребности растений, умеют планировать и проводить простой эксперимент</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 4 -->
+                    <div class="lesson-card" data-category="biology" data-age="middle">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--middle">Средняя школа</span>
+                            <span class="lesson-card__type badge badge--experiment">эксперимент</span>
+                        </div>
+                        <h3 class="lesson-card__title">Фотосинтез и дыхание растений</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> исследовать процессы фотосинтеза и дыхания через измерение уровня CO₂ в гроубоксе</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Учащиеся измеряют уровень CO₂ в гроубоксе при разном освещении. Сравнивают показатели при включённом и выключенном свете. Строят графики изменения CO₂ во времени.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Объясняет теорию фотосинтеза, помогает настроить датчики, организует анализ данных</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Работа с датчиками CO₂, проведение измерений, построение графиков, анализ результатов, формулирование выводов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Замкнутая среда гроубокса позволяет точно измерять изменение концентрации газов при контролируемом освещении</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся понимают механизм фотосинтеза, умеют работать с датчиками, анализировать данные</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 5 -->
+                    <div class="lesson-card" data-category="ecology" data-age="middle">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--middle">Средняя школа</span>
+                            <span class="lesson-card__type badge badge--observation">наблюдение</span>
+                        </div>
+                        <h3 class="lesson-card__title">Круговорот веществ в экосистеме</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> смоделировать замкнутую экосистему и проследить круговорот веществ</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Создание мини-экосистемы в гроубоксе: растения, почва, микроорганизмы. Наблюдение за циклами воды и питательных веществ. Анализ устойчивости системы.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Объясняет принципы экосистем, помогает создать модель, направляет наблюдения</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Создание экосистемы, мониторинг параметров, выявление связей между компонентами, анализ устойчивости</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс служит замкнутой камерой для моделирования и наблюдения за экосистемой в контролируемых условиях</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся понимают принципы функционирования экосистем, видят круговорот веществ на практике</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 6 -->
+                    <div class="lesson-card" data-category="biology" data-age="middle">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--middle">Средняя школа</span>
+                            <span class="lesson-card__type badge badge--experiment">эксперимент</span>
+                        </div>
+                        <h3 class="lesson-card__title">Влияние света на рост растения</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> исследовать зависимость роста растений от интенсивности и спектра освещения</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Учащиеся настраивают разные режимы освещения в гроубоксе: красный, синий, полный спектр, разная интенсивность. Сравнивают скорость роста, качество листьев, общую биомассу.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Помогает настроить LED-освещение, объясняет роль разных спектров для фотосинтеза</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Настройка режимов, измерения, сравнительный анализ, оформление результатов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>LED-система гроубокса позволяет задавать любой спектр и интенсивность, создавать контролируемые условия</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся понимают роль света в жизни растений, умеют планировать многофакторный эксперимент</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 7 -->
+                    <div class="lesson-card" data-category="technology" data-age="middle">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--middle">Средняя школа</span>
+                            <span class="lesson-card__type badge badge--experiment">эксперимент</span>
+                        </div>
+                        <h3 class="lesson-card__title">Почва и питательные вещества</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> изучить состав почвы и роль питательных веществ в развитии растений</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Сравнение роста растений на разных субстратах: обычная почва, торф, гидропоника. Добавление удобрений. Наблюдение за признаками дефицита элементов.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Объясняет состав почвы, роль NPK, помогает организовать эксперимент</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Подготовка субстратов, посадка, наблюдения, выявление дефицита элементов, выводы</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс обеспечивает одинаковые условия освещения и температуры для всех вариантов, различается только субстрат</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся знают состав почвы, понимают роль питательных веществ, умеют определять дефицит элементов</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 8 -->
+                    <div class="lesson-card" data-category="biology" data-age="senior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--senior">Старшая школа</span>
+                            <span class="lesson-card__type badge badge--experiment">эксперимент</span>
+                        </div>
+                        <h3 class="lesson-card__title">Физиология растений</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> углублённо изучить физиологические процессы растений: водный обмен, минеральное питание, гормональную регуляцию</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Измерение скорости транспирации при разной влажности. Анализ состава питательных растворов. Изучение влияния ауксинов на корнеобразование. Статистическая обработка данных.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Руководит исследованием, объясняет методы, помогает со статистикой</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Проведение экспериментов, расчёты, статистический анализ, оформление результатов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс обеспечивает точный контроль влажности, температуры и освещения для воспроизводимости опытов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся владеют методами физиологических исследований, умеют обрабатывать данные статистически</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 9 -->
+                    <div class="lesson-card" data-category="project" data-age="senior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--senior">Старшая школа</span>
+                            <span class="lesson-card__type badge badge--project">проект</span>
+                        </div>
+                        <h3 class="lesson-card__title">Биоинженерия и агротехнологии</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> познакомить с современными методами селекции, генетики и автоматизации в растениеводстве</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Проектная работа: разработка системы автоматического мониторинга для гроубокса. Изучение основ селекции. Создание прототипа датчика. Презентация проекта.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Координирует проект, консультирует группы, организует защиту проектов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Проектирование, программирование, сборка прототипа, тестирование, презентация</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс служит платформой для тестирования разработанных систем мониторинга и управления</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся знакомятся с агротехнологиями, получают опыт проектной работы</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 10 -->
+                    <div class="lesson-card" data-category="ecology" data-age="senior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--senior">Старшая школа</span>
+                            <span class="lesson-card__type badge badge--project">проект</span>
+                        </div>
+                        <h3 class="lesson-card__title">Климат и агроэкология</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> исследовать влияние климатических факторов на продуктивность растений</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Моделирование различных климатических условий в гроубоксе: засуха, повышенная влажность, перепады температур. Оценка стрессовых реакций. Разработка рекомендаций.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Объясняет принципы агроэкологии, помогает спланировать исследование</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Моделирование условий, оценка стресса, анализ адаптационных механизмов, разработка рекомендаций</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс позволяет моделировать различные климатические сценарии в контролируемых условиях</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся понимают влияние климата на растения, умеют разрабатывать адаптационные стратегии</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 11 -->
+                    <div class="lesson-card" data-category="technology" data-age="senior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--senior">Старшая школа</span>
+                            <span class="lesson-card__type badge badge--experiment">эксперимент</span>
+                        </div>
+                        <h3 class="lesson-card__title">Управление средой выращивания</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> освоить системы контроля температуры, влажности, освещения и вентиляции в гроубоксе</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Настройка параметров среды гроубокса. Программирование режимов. Сбор данных с датчиков. Оптимизация условий для конкретной культуры.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Обучает работе с системой управления, помогает с программированием режимов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Настройка параметров, программирование, сбор данных, анализ, оптимизация</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс — основной объект работы: настройка всех параметров среды, мониторинг датчиков, управление режимами</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся умеют настраивать и оптимизировать среду выращивания, работают с системами автоматизации</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Lesson 12 -->
+                    <div class="lesson-card" data-category="project" data-age="senior">
+                        <div class="lesson-card__header">
+                            <span class="lesson-card__age badge badge--senior">Старшая школа</span>
+                            <span class="lesson-card__type badge badge--project">проект</span>
+                        </div>
+                        <h3 class="lesson-card__title">Исследовательский проект: оптимизация выращивания</h3>
+                        <p class="lesson-card__goal"><strong>Цель:</strong> провести самостоятельное исследование по оптимизации условий выращивания в гроубоксе</p>
+                        <div class="lesson-card__details">
+                            <div class="lesson-card__detail">
+                                <strong>Ход занятия:</strong>
+                                <p>Учащиеся самостоятельно выбирают фактор для исследования, формулируют гипотезу, планируют эксперимент, проводят его в гроубоксе, анализируют данные и представляют результаты.</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Роль учителя:</strong>
+                                <p>Научное руководство: помощь в планировании, консультации по методике, проверка выводов</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Активность учеников:</strong>
+                                <p>Выбор темы, планирование, проведение эксперимента, анализ данных, презентация</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Использование гроубокса:</strong>
+                                <p>Гроубокс — основная экспериментальная платформа для проведения исследования</p>
+                            </div>
+                            <div class="lesson-card__detail">
+                                <strong>Результат:</strong>
+                                <p>Учащиеся получают опыт полноценного научного исследования, развивают навыки проектной работы</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Constructor Section -->
+        <section class="constructor" id="constructor">
+            <div class="container constructor__inner">
+                <div class="constructor__header">
+                    <span class="section-label">Конструктор урока</span>
+                    <h2 class="section-title">Соберите свой сценарий занятия</h2>
+                    <p class="section-description">Выберите параметры, и мы подберём подходящий сценарий урока с подробным планом</p>
+                </div>
+                <div class="constructor__form" id="constructorForm">
+                    <div class="constructor__group">
+                        <label class="constructor__label" for="constructorAge">Возрастная группа</label>
+                        <select class="constructor__select" id="constructorAge">
+                            <option value="">Выберите возрастную группу</option>
+                            <option value="junior">Младшая школа (1–4 класс)</option>
+                            <option value="middle">Средняя школа (5–9 класс)</option>
+                            <option value="senior">Старшая школа (10–11 класс)</option>
+                        </select>
+                    </div>
+                    <div class="constructor__group">
+                        <label class="constructor__label" for="constructorTopic">Тема</label>
+                        <select class="constructor__select" id="constructorTopic">
+                            <option value="">Сначала выберите возрастную группу</option>
+                        </select>
+                    </div>
+                    <div class="constructor__group">
+                        <label class="constructor__label" for="constructorFormat">Формат занятия</label>
+                        <select class="constructor__select" id="constructorFormat">
+                            <option value="">Выберите формат</option>
+                            <option value="observation">Наблюдение</option>
+                            <option value="experiment">Эксперимент</option>
+                            <option value="project">Проект</option>
+                        </select>
+                    </div>
+                    <button class="btn btn--primary btn--large" id="generateLessonBtn" disabled>Сгенерировать урок</button>
+                </div>
+                <div class="constructor__result" id="constructorResult" style="display: none;">
+                    <div class="constructor__result-card" id="constructorResultCard">
+                        <!-- Generated lesson will appear here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Growbox Guide Section -->
+        <section class="growbox-guide" id="growbox-guide">
+            <div class="container growbox-guide__inner">
+                <div class="growbox-guide__header">
+                    <span class="section-label">Как использовать</span>
+                    <h2 class="section-title">Гроубокс на уроке: практическое руководство</h2>
+                    <p class="section-description">Пошаговая инструкция по организации занятия с использованием гроубокса</p>
+                </div>
+                <div class="guide-steps">
+                    <div class="guide-step">
+                        <div class="guide-step__number">1</div>
+                        <h3 class="guide-step__title">Подготовка гроубокса</h3>
+                        <p class="guide-step__text">Проверьте подключение гроубокса к электросети. Убедитесь, что все датчики работают: температура, влажность, освещённость, уровень CO₂. Заполните резервуар для воды. Установите нужный субстрат или систему гидропоники.</p>
+                    </div>
+                    <div class="guide-step">
+                        <div class="guide-step__number">2</div>
+                        <h3 class="guide-step__title">Настройка параметров</h3>
+                        <p class="guide-step__text">Задайте параметры среды в соответствии с планом урока: температуру (обычно 20–25°C), влажность (60–80%), режим освещения (12–16 часов в сутки), спектр LED. Для экспериментов можно варьировать один параметр, оставляя остальные постоянными.</p>
+                    </div>
+                    <div class="guide-step">
+                        <div class="guide-step__number">3</div>
+                        <h3 class="guide-step__title">Посадка материала</h3>
+                        <p class="guide-step__text">Раздайте учащимся семена или рассаду. Покажите правильную технику посадки: глубина заделки, расстояние между растениями, полив после посадки. Пронумеруйте или промаркируйте варианты для эксперимента.</p>
+                    </div>
+                    <div class="guide-step">
+                        <div class="guide-step__number">4</div>
+                        <h3 class="guide-step__title">Организация наблюдений</h3>
+                        <p class="guide-step__text">Определите расписание наблюдений: ежедневно или через день. Раздайте дневники наблюдений или карточки измерений. Научите пользоваться измерительными приборами: линейкой, датчиками, весами. Покажите, как фиксировать данные в таблице.</p>
+                    </div>
+                    <div class="guide-step">
+                        <div class="guide-step__number">5</div>
+                        <h3 class="guide-step__title">Анализ и выводы</h3>
+                        <p class="guide-step__text">По окончании периода наблюдений организуйте анализ данных: построение графиков, сравнение вариантов, статистическая обработка. Обсудите результаты, помогите сформулировать выводы. Свяжите результаты с теоретическим материалом.</p>
+                    </div>
+                    <div class="guide-step">
+                        <div class="guide-step__number">6</div>
+                        <h3 class="guide-step__title">Оформление результатов</h3>
+                        <p class="guide-step__text">Помогите учащимся оформить результаты: отчёт, презентация, постер. Для проектных работ организуйте защиту. Оцените работу по заранее определённым критериям: точность наблюдений, качество анализа, глубина выводов.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Section -->
+        <section class="game" id="game">
+            <div class="container game__inner">
+                <div class="game__header">
+                    <span class="section-label">Игровой раздел</span>
+                    <h2 class="section-title">Квиз: Мир растений</h2>
+                    <p class="section-description">Проверьте свои знания о растениях, фотосинтезе и выращивании в гроубоксе</p>
+                </div>
+                <div class="game__visual">
+                    <img src="assets/game-visual.svg" alt="Иллюстрация: игровой квиз про растения">
+                </div>
+                <div class="game__quiz" id="gameQuiz">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress__bar">
+                            <div class="quiz-progress__fill" id="quizProgressFill"></div>
+                        </div>
+                        <span class="quiz-progress__text" id="quizProgressText">Вопрос 1 из 8</span>
+                    </div>
+                    <div class="quiz-question" id="quizQuestion">
+                        <h3 class="quiz-question__title" id="quizQuestionTitle"></h3>
+                        <div class="quiz-question__options" id="quizOptions"></div>
+                        <div class="quiz-question__explanation" id="quizExplanation" style="display: none;"></div>
+                    </div>
+                    <div class="quiz-actions" id="quizActions">
+                        <button class="btn btn--primary" id="quizNextBtn" style="display: none;">Следующий вопрос</button>
+                    </div>
+                </div>
+                <div class="game__result" id="gameResult" style="display: none;">
+                    <div class="game__result-card">
+                        <div class="game__result-icon">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="40" cy="40" r="36" stroke="#2D6A4F" stroke-width="3" fill="none"/>
+                                <path d="M24 40l10 10 22-22" stroke="#52B788" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="game__result-title" id="gameResultTitle">Результат</h3>
+                        <p class="game__result-score" id="gameResultScore"></p>
+                        <p class="game__result-message" id="gameResultMessage"></p>
+                        <button class="btn btn--primary" id="quizRestartBtn">Пройти ещё раз</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <div class="container faq__inner">
+                <div class="faq__header">
+                    <span class="section-label">Частые вопросы</span>
+                    <h2 class="section-title">FAQ</h2>
+                </div>
+                <div class="faq__list" id="faqList">
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Что такое гроубокс?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Гроубокс (grow box) — это закрытая установка для выращивания растений с контролируемой средой. Он оснащён системой освещения (обычно LED), вентиляцией, датчиками температуры, влажности и CO₂. Гроубокс позволяет создавать оптимальные условия для роста растений независимо от внешних факторов и времени года.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Для каких предметов подходит гроубокс?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Гроубокс можно использовать на уроках биологии (изучение физиологии растений, фотосинтеза, роста), экологии (экосистемы, круговорот веществ), технологии (автоматизация, агротехнологии), а также в рамках проектной деятельности и факультативов.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Какие растения можно выращивать в гроубоксе?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Для учебных целей лучше всего подходят быстрорастущие культуры: кресс-салат, редис, базилик, салат листовой, томаты черри. Также можно выращивать зелень, микрозелень, проводить эксперименты с разными культурами для сравнения скорости роста и требований к условиям.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Сколько времени занимает занятие с гроубоксом?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Одно занятие обычно длится 40–45 минут (стандартный урок). Однако наблюдения за растениями проводятся регулярно в течение 1–4 недель. Посадка и первичные измерения занимают один урок, последующие наблюдения — 10–15 минут в начале каждого урока, анализ и выводы — заключительное занятие.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Нужна ли специальная подготовка учителя?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Специальной подготовки не требуется. Все сценарии уроков содержат подробные инструкции. Базовое управление гроубоксом (включение, настройка параметров, полив) осваивается за 15–20 минут. Методические материалы включают теоретическую справку и ответы на возможные вопросы учащихся.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Как получить доступ к методическим материалам?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Нажмите кнопку «Открыть материалы» или «Получить материалы» на карточке урока, заполните форму, и мы отправим вам полный пакет материалов: сценарии уроков, карточки наблюдений, шаблоны дневников, презентации и дополнительные ресурсы.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section class="contacts" id="contacts">
+            <div class="container contacts__inner">
+                <div class="contacts__header">
+                    <span class="section-label">Контакты</span>
+                    <h2 class="section-title">Свяжитесь с нами</h2>
+                    <p class="section-description">Оставьте заявку, и мы отправим вам полный комплект методических материалов, ответим на вопросы и поможем организовать работу с гроубоксом в вашей школе</p>
+                </div>
+                <div class="contacts__form">
+                    <form class="form" id="contactForm">
+                        <div class="form__group">
+                            <label class="form__label" for="contactName">Ваше имя</label>
+                            <input class="form__input" type="text" id="contactName" name="name" placeholder="Иван Петров" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label" for="contactEmail">Электронная почта</label>
+                            <input class="form__input" type="email" id="contactEmail" name="email" placeholder="ivan@school.ru" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label" for="contactPurpose">Цель обращения</label>
+                            <select class="form__select" id="contactPurpose" name="purpose" required>
+                                <option value="">Выберите цель</option>
+                                <option value="materials">Получить методические материалы</option>
+                                <option value="consultation">Консультация по использованию гроубокса</option>
+                                <option value="cooperation">Сотрудничество</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label" for="contactMessage">Сообщение</label>
+                            <textarea class="form__textarea" id="contactMessage" name="message" placeholder="Расскажите, чем мы можем помочь..." rows="4"></textarea>
+                        </div>
+                        <button class="btn btn--primary btn--large" type="submit">Отправить</button>
+                    </form>
+                    <div class="form__success" id="contactSuccess" style="display: none;">
+                        <div class="form__success-icon">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="20" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                                <path d="M14 24l7 7 13-13" stroke="#52B788" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Спасибо!</h3>
+                        <p>Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <a href="#hero" class="footer__logo">
+                    <img src="assets/logo.svg" alt="Зелёная лаборатория" class="footer__logo-icon">
+                    <span>Зелёная лаборатория</span>
+                </a>
+                <p class="footer__desc">Методические материалы по использованию гроубокса в школьном обучении</p>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Разделы</h4>
+                <ul class="footer__links">
+                    <li><a href="#about">О ресурсе</a></li>
+                    <li><a href="#methodics">Методические материалы</a></li>
+                    <li><a href="#lessons">Примеры уроков</a></li>
+                    <li><a href="#constructor">Конструктор урока</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Дополнительно</h4>
+                <ul class="footer__links">
+                    <li><a href="#growbox-guide">Как использовать гроубокс</a></li>
+                    <li><a href="#game">Игровой раздел</a></li>
+                    <li><a href="#faq">Частые вопросы</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Быстрые ссылки</h4>
+                <div class="footer__quick-links">
+                    <button class="btn btn--small btn--outline" data-modal="materials">Получить материалы</button>
+                    <a href="#game" class="btn btn--small btn--outline">Игровой раздел</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 Зелёная лаборатория. Образовательный ресурс.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Наверх">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 14l5-5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose" aria-label="Закрыть">&times;</button>
+            <h3 class="modal__title">Получить методические материалы</h3>
+            <p class="modal__subtitle">Заполните форму, и мы отправим вам полный комплект материалов</p>
+            <form class="modal__form" id="modalForm" action="https://formsubmit.co/tompulpie@gmail.com" method="POST">
+                <!-- FormSubmit configuration -->
+                <input type="hidden" name="_subject" value="Новая заявка — Зелёная лаборатория">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="">
+                <input type="text" name="_honey" style="display:none">
+                <div class="form__group">
+                    <label class="form__label" for="modalName">Ваше имя</label>
+                    <input class="form__input" type="text" id="modalName" name="Имя" placeholder="Иван Петров" required>
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="modalEmail">Электронная почта</label>
+                    <input class="form__input" type="email" id="modalEmail" name="Email_заявителя" placeholder="ivan@school.ru" required>
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="modalGoal">Цель обращения</label>
+                    <select class="form__select" id="modalGoal" name="Цель" required>
+                        <option value="">Выберите цель</option>
+                        <option value="Получить все материалы">Получить все материалы</option>
+                        <option value="Материалы для младшей школы">Материалы для младшей школы</option>
+                        <option value="Материалы для средней школы">Материалы для средней школы</option>
+                        <option value="Материалы для старшей школы">Материалы для старшей школы</option>
+                        <option value="Конкретный урок">Конкретный урок</option>
+                    </select>
+                </div>
+                <button class="btn btn--primary btn--large" type="submit">Отправить заявку</button>
+            </form>
+            <div class="modal__success" id="modalSuccess" style="display: none;">
+                <div class="modal__success-icon">
+                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="28" cy="28" r="24" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                        <path d="M16 28l8 8 16-16" stroke="#52B788" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Заявка отправлена!</h3>
+                <p>Мы отправим материалы на указанную электронную почту в ближайшее время.</p>
+            </div>
+            <div class="modal__quick-links">
+                <h4>Быстрый доступ к разделам:</h4>
+                <div class="modal__quick-links-grid">
+                    <a href="#methodics" class="modal__quick-link">Методические материалы</a>
+                    <a href="#lessons" class="modal__quick-link">Примеры уроков</a>
+                    <a href="#constructor" class="modal__quick-link">Конструктор урока</a>
+                    <a href="#game" class="modal__quick-link">Игровой раздел</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
